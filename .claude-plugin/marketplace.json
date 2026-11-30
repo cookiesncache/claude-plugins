@@ -5,15 +5,14 @@
   },
   "metadata": {
     "description": "Official plugin marketplace for cookiesncache Claude Code plugins.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "travel-planner",
       "source": {
         "source": "url",
-        "url": "https://github.com/cookiesncache/travel-planner.git",
-        "sha": "1becae209f18cd84d4dbce1b65478fb84e017d91"
+        "url": "https://github.com/cookiesncache/travel-planner.git"
       },
       "description": "Guides Claude through planning any trip end-to-end — road trips, flights, international travel, city breaks — using a 7-step workflow: activity & dining discovery, adversarial feasibility (pacing, weather, budget, safety, legality, seasonal routes), trip readiness (visa, packing, vaccinations, insurance), schedule, tasks, and reminders — all built around a connector-agnostic travel plan that syncs with your calendar, itinerary, and task apps. Includes slash commands for direct invocation."
     },
