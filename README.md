@@ -13,7 +13,6 @@ The marketplace catalog (`marketplace.json`) is versioned independently from ind
 How each plugin is sourced:
 
 - **Travel planner** follows its repository's default branch, with no pinned commit. Claude Code offers an update only when the `version` in its `plugin.json` changes, so a release is just a version bump pushed to that repo, with no change here. Commits between releases don't reach existing installs.
-- **Triforce** is pinned to a commit SHA. A release means updating that SHA here.
 
 ## Update
 
@@ -26,4 +25,7 @@ Without auto-update, run `/plugin marketplace update cookiesncache-marketplace` 
 | Plugin | Description |
 |---|---|
 | [Travel planner](https://github.com/cookiesncache/travel-planner) | End-to-end trip planning with a multi-step workflow |
-| [Triforce](https://github.com/cookiesncache/triforce) | Orchestrated build-and-audit workflow whose reviewer stops |
+
+## Retired
+
+- **Triforce** was retired on 2026-12-04 and removed from the catalog. If you have it installed, run `claude plugin uninstall triforce@cookiesncache-marketplace`. Its `Stop` hook otherwise keeps running at the end of every turn.
